@@ -1,0 +1,12 @@
+services:
+  extract:
+    build: .
+    volumes:
+      - .:/app
+    command: php extract-users.php
+
+  get-user-id:
+    build: .
+    volumes:
+      - .:/app
+    entrypoint: ["php", "get-user-id.php"]
